@@ -1,3 +1,18 @@
+# 鹈鹕的海边骑行
+
+用两种插画风格表现同一段海滨骑行，切换晴日与日落，暂停画面或调整速度，对照 SVG 动画实现。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/-pelican-two-styles/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/-pelican-two-styles/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [插画版](https://github.com/johnhuasheng/-pelican-two-styles/tree/main/%E9%B9%88%E9%B9%95%E9%AA%91%E8%A1%8C%E6%9C%AC%E5%9C%B0%E7%89%88)
+- [海岸版](https://github.com/johnhuasheng/-pelican-two-styles/tree/main/Pelican-Coast-Offline)
+
+---
+
+## 原项目文档
+
 # 鹈鹕的海边骑行 · 两种风格
 
 这个项目收录了两种可以独立运行的鹈鹕骑行网页。每个版本的 SVG、样式和脚本都包含在各自的 `index.html` 中，无需安装依赖。
